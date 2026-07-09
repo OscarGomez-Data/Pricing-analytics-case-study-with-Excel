@@ -23,9 +23,13 @@ This end-to-end pricing analytics project uses Excel to evaluate shipping costs,
 - **Tools used:** Excel and Power Point.
 - **Steps:**  
   Step 1: Understand the data.
-  Step 2: Data Cleaning and Validation. 
-  Step 3: Apply costs (Tab Shipment Analysis). 
+  
+  Step 2: Data Cleaning and Validation.
+  
+  Step 3: Apply costs (Tab Shipment Analysis).
+  
   Step 4: QA/validation Checks.
+  
   Step 5: Results Summary & Insights.
 
 
@@ -34,19 +38,28 @@ This end-to-end pricing analytics project uses Excel to evaluate shipping costs,
 
 ## 📈 Calculations and formulas:
 **Vendor 1**
+
 •	Round shipment weights up to the nearest whole pound. 
+
 •	Applied INDEX/MATCH lookup by weight tier and destination country.
+
 **Vendor 2**
+
 •	Use INDEX/MATCH to retrieve rates: Rate Per Piece and Rate Per Pound. 
+
 •	Applied pricing formula: Rate Per Piece + (Weight × Rate Per Pound) 
+
 **Vendor 3**
+
 •	Converted LB to KG. 
+
 •	Use INDEX/MATCH to retrieve rates: Rate per piece and Rate per KG. 
+
 •	Applied pricing formula: Rate Per Piece + (Weight KG × Rate Per KG)
 
 ## 📊 Key Results
 -**In Excel**:
---Analyzed **450 international shipments** across **5 destination countries**. 
+- Analyzed **450 international shipments** across **5 destination countries**. 
 - Compared **three vendor pricing models** with different charging structures. 
 - Identified the lowest-cost vendor for each shipment and destination. 
 - Calculated average shipping cost per vendor. 
