@@ -10,7 +10,12 @@ This end-to-end pricing analytics project uses Excel to evaluate shipping costs,
 - **Key variables:** Vendor Cost, Shipment Weight, Destination.
 - **Processing:** Review the data in Excel, Apply Cost, QA/Validation Checks, Results Summary & Insights on Excel.
 
+Opcion 1:
+![ Access dataset](  https://github.com/OscarGomez-Data/Pricing-analytics-case-study-with-Excel/blob/main/Vendor_Pricing_Analysis.xlsx)  
+
+Opcion 2:
 -**Access dataset:** [Download dataset]( Vendor_Pricing_Analysis.xlsx)  
+
 
 ##❓Main Questions
 -**In Excel**:
@@ -21,11 +26,17 @@ This end-to-end pricing analytics project uses Excel to evaluate shipping costs,
 ## 🛠️ Methodology
 - **Tools used:** Excel and Power Point.
 - **Steps:**  
-- Step 1: Understand the data.
-- Step 2: Data Cleaning and Validation. 
-- Step 3: Apply costs (Tab Shipment Analysis). 
-- Step 4: QA/validation Checks.
-- Step 5: Results Summary & Insights.
+  Step 1: Understand the data.
+  Step 2: Data Cleaning and Validation. 
+  Step 3: Apply costs (Tab Shipment Analysis). 
+  Step 4: QA/validation Checks.
+  Step 5: Results Summary & Insights.
+
+![ Access all the steps detailed here]( https://github.com/OscarGomez-Data/Pricing-analytics-case-study-with-Excel/blob/main/Vendor_Pricing_Analysis.pdf )  
+
+
+**Access all the steps detailed here: ** [Download file]( Vendor_Pricing_Analysis.pdf)  
+
 
 ## 📈 Calculations and formulas:
 **Vendor 1**
@@ -70,6 +81,7 @@ Objective: Compare average costs between vendors.
 
 -Here you can see the full dashboard:  
 
+![ Access full dashboard](  https://github.com/OscarGomez-Data/Pricing-analytics-case-study-with-Excel/blob/main/Vendor_Pricing_Analysis.xlsx)  
 
 ## ✅ Conclusions and Recommendations
 # Vendor Cost Analysis Report
